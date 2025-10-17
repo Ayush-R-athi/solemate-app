@@ -1,0 +1,15 @@
+.container {
+  background-color: #0f172a; /* This is the same as bg-slate-900 */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  color: white;
+  font-size: 3rem; /* Same as text-5xl */
+  line-height: 1;
+  font-weight: 700; /* Same as font-bold */
+  text-decoration-line: underline;
+}
